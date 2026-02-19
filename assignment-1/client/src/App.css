@@ -1,0 +1,21 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: navy;
+  padding: 10px;
+}
+
+.header a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}  
